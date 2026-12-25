@@ -1,0 +1,5 @@
+Project: DevOps Practice
+Platform: Linux
+Version Control: Git
+Repository: GitHub
+Status: Active
